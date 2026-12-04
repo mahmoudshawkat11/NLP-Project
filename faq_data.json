@@ -1,0 +1,437 @@
+{
+ "_note": "Questions/answers built from the AASTMT College of AI website (Grading System and Education System pages). Items with source 'VERIFY...' only point to the official channel: check them against your own college's bylaws. Paraphrases were drafted by an assistant; replace or add paraphrases written by classmates for a more honest test set. Paraphrase #1 of each FAQ is DEV, the rest are TEST.",
+ "faqs": [
+  {
+   "question": "What is the passing mark for a course?",
+   "answer": "To pass a course you need a total of at least 50 out of 100 and at least 12 out of 40 in the final exam.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "How many marks do I need to pass a subject?",
+    "What is the minimum score in the final exam to succeed in a course?",
+    "Is 50 out of 100 enough to pass or is there a final exam minimum?"
+   ]
+  },
+  {
+   "question": "What happens if I miss the final exam without an excuse?",
+   "answer": "If a student fails to attend the final exam without an acceptable excuse, the grade for that exam is zero.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "I did not show up to my final exam and have no excuse, what is my grade?",
+    "What is the penalty for being absent from a final exam?",
+    "Will I get zero if I skip the end of semester exam?"
+   ]
+  },
+  {
+   "question": "What is the maximum grade when I repeat a failed course?",
+   "answer": "If you repeat a course you failed and pass it, the maximum grade you can get is 3.00 (B, Very Good).",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "If I retake a course that I failed, what is the highest grade I can receive?",
+    "Is there a cap on my grade when I re-study a failed subject?",
+    "Can I get an A after repeating a course I failed?"
+   ]
+  },
+  {
+   "question": "Can I repeat a course I passed to improve my grade?",
+   "answer": "Yes. If you repeat a course you passed to improve your grade, you get the highest grade you achieved.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "I passed a course with a low grade, can I take it again to raise it?",
+    "Which grade counts if I study a passed subject a second time?",
+    "Is it allowed to retake a successful course for a better mark?"
+   ]
+  },
+  {
+   "question": "Do F and D grades count in my GPA?",
+   "answer": "Yes. An F or a conditioned pass (D) is recorded in your permanent report and included in both the semester and cumulative GPA.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Are failing grades included when the GPA is calculated?",
+    "Does a D in a course stay in my permanent record and affect my average?",
+    "Will my F grade be removed from the cumulative GPA?"
+   ]
+  },
+  {
+   "question": "What is an incomplete grade and what should I do about it?",
+   "answer": "If you get an incomplete grade you must arrange to change it before the first week of the following semester, otherwise you are considered withdrawn from the course.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "I got an incomplete in a course, how long do I have to fix it?",
+    "What happens if I do not resolve my incomplete grade in time?",
+    "Until when can an incomplete mark be changed?"
+   ]
+  },
+  {
+   "question": "What is academic probation?",
+   "answer": "A student is placed on probation if the GPA is below 2.0 in any regular semester, and this requires reducing the educational load.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "When am I put under probation?",
+    "What GPA in a semester leads to an academic warning?",
+    "What does it mean to be on probation and what changes for my course load?"
+   ]
+  },
+  {
+   "question": "What is underachievement probation?",
+   "answer": "A student is placed on probation due to underachievement when the completed credit hours are below 50% of the hours they were supposed to complete in the semesters since admission.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Why can I be put on probation even if my GPA is fine?",
+    "What does under achievement mean in the Academy regulations?",
+    "What happens if I complete less than half of the credit hours I should have finished?"
+   ]
+  },
+  {
+   "question": "What is forced withdrawal?",
+   "answer": "A student receives a forced withdrawal if the absence percentage allowed in a course is exceeded, according to the regulations.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "What happens if I miss too many lectures in a course?",
+    "Can I be withdrawn from a course because of absences?",
+    "What is the consequence of exceeding the allowed absence?"
+   ]
+  },
+  {
+   "question": "How long is a regular semester?",
+   "answer": "A regular semester lasts 15 weeks, followed by two weeks for the final exams.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "How many weeks is the fall or spring term?",
+    "How much time do the final exams take after the semester ends?",
+    "What is the duration of one semester at the Academy?"
+   ]
+  },
+  {
+   "question": "When do the semesters start?",
+   "answer": "The Fall semester starts in September, the Spring semester starts in February, and the optional summer semester starts in June or July. The Academy President sets the exact dates.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "In which month does the fall semester begin?",
+    "When does the spring term start each year?",
+    "What are the starting dates of the academic terms?"
+   ]
+  },
+  {
+   "question": "Is there a summer semester?",
+   "answer": "Yes, an optional summer semester lasts 5 weeks, followed by one week for the final exams.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "How long does the summer term last?",
+    "Can I study during the summer to finish courses faster?",
+    "Is summer study compulsory or optional?"
+   ]
+  },
+  {
+   "question": "How is the GPA calculated?",
+   "answer": "The GPA is calculated by dividing the points achieved by the total number of registered credit hours, where points are the course grade multiplied by the course credit hours.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "What is the formula for computing my grade point average?",
+    "How do credit hours affect my GPA?",
+    "How are points and registered hours used to get the cumulative average?"
+   ]
+  },
+  {
+   "question": "What is the GPA scale?",
+   "answer": "The GPA ranges between 0.0 and 4.0.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "What is the maximum GPA at the Academy?",
+    "Out of how many is the grade point average measured?",
+    "What is the range of the GPA?"
+   ]
+  },
+  {
+   "question": "What is a transcript?",
+   "answer": "A transcript is a record of your academic path: the courses you studied each semester with codes, credit hours and grades, plus transferred courses, the semester average and the GPA.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "What information does the academic transcript contain?",
+    "What does my academic record show?",
+    "Does the transcript list my grades for every semester?"
+   ]
+  },
+  {
+   "question": "What does an academic advisor do?",
+   "answer": "The academic advisor is a staff member or teaching assistant who supervises a group of students and guides them in choosing courses and tracks that fit their abilities, and explains plans and courses. Refer to your advisor for any educational issue.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Who should I ask about choosing my courses?",
+    "What is the role of the academic supervisor?",
+    "Who can guide me about my study plan?"
+   ]
+  },
+  {
+   "question": "Is there an orientation program for new students?",
+   "answer": "Yes. The Academy organizes an orientation program at the beginning of each semester covering the education system, plans, registration procedures, grading, accommodation, and student rights and responsibilities.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Do new students get an introduction session?",
+    "What does the freshman orientation explain?",
+    "Is there a welcome program that explains registration and grading?"
+   ]
+  },
+  {
+   "question": "What is the academic integrity policy?",
+   "answer": "Students must follow the codes of ethics and integrity in acquiring and presenting knowledge, documenting original sources, and must provide accurate data for published research and projects.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Is plagiarism allowed in projects and reports?",
+    "What are the rules about copying and citing sources?",
+    "What does the Academy expect regarding honesty in academic work?"
+   ]
+  },
+  {
+   "question": "How many credit hours are required for the Intelligent Systems major?",
+   "answer": "The Intelligent Systems program in the College of Artificial Intelligence is listed as a 135 credit hour program.",
+   "source": "aast.edu College of AI majors list",
+   "paraphrases": [
+    "How many credit hours is the AI intelligent systems degree?",
+    "What is the total number of hours I need to complete my program?",
+    "How long is the credit hour plan of the Data Science and Intelligent Systems majors?"
+   ]
+  },
+  {
+   "question": "Which majors does the College of Artificial Intelligence offer?",
+   "answer": "The College of Artificial Intelligence offers the Intelligent Systems and Data Science majors.",
+   "source": "aast.edu College of AI majors list",
+   "paraphrases": [
+    "What specializations can I choose in the AI college?",
+    "Is Data Science one of the available programs?",
+    "What are the undergraduate programs in the college?"
+   ]
+  },
+  {
+   "question": "What GPA points is a B+ for students registered from 2023?",
+   "answer": "For students with a registration number from 2310-00000, a B+ is a score from 84 to below 88 and equals 3.20 GPA points.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "How many points is a B plus for the new grading system?",
+    "Which score range equals a B+ for newer students?",
+    "What is the GPA value of B+ for recent registrations?"
+   ]
+  },
+  {
+   "question": "Which grading system applies to students registered before 2023?",
+   "answer": "Students with a registration number before 2310-00000 use the older scale, for example A+ is 95 or above (4.00), B is 75 to below 80 (3.00), C is 60 to below 65 (2.00), and F is below 50.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Is the grading scale different for older students?",
+    "What is the grade table for registration numbers before 2310?",
+    "How are scores converted to grades for the old batches?"
+   ]
+  },
+  {
+   "question": "Can I repeat courses I studied more than one academic year ago?",
+   "answer": "No. Students are not allowed to repeat courses that have been studied over more than one full academic year.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "Is there a time limit to re-study a course?",
+    "Can I retake a subject that I took long ago?",
+    "Are courses from earlier years eligible for repetition?"
+   ]
+  },
+  {
+   "question": "What should I do if I have a D conditioned pass and my GPA is low?",
+   "answer": "If you do not reach the required cumulative GPA you have to repeat the courses with a conditioned pass until you reach a cumulative average of 2.00 or more.",
+   "source": "aast.edu College of AI: Grading System / Education System pages",
+   "paraphrases": [
+    "My cumulative average is below 2.00, what should I do?",
+    "Do I need to retake courses where I got a D to raise my average?",
+    "How can I reach the minimum required GPA?"
+   ]
+  },
+  {
+   "question": "What is the Academy hotline number?",
+   "answer": "The Academy contact number shown on the website is 19838.",
+   "source": "aast.edu website header",
+   "paraphrases": [
+    "How can I call the university?",
+    "Which phone number can I use to contact AASTMT?",
+    "Is there a call center for inquiries?"
+   ]
+  },
+  {
+   "question": "Where do I log in to the student portal?",
+   "answer": "Students log in through the Student Portal login page linked from the Academy website under Login, Students.",
+   "source": "aast.edu website header",
+   "paraphrases": [
+    "How can I access my student account online?",
+    "Where is the login page for students?",
+    "What is the website to check my student portal?"
+   ]
+  },
+  {
+   "question": "How do I register for courses?",
+   "answer": "Course registration is done online through the Academy's online registration, guided by your academic advisor and your educational program plan. Check the academic calendar for registration dates.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "What are the steps to enroll in classes this semester?",
+    "Where can I sign up for my subjects?",
+    "How do I choose and register my courses with the advisor?"
+   ]
+  },
+  {
+   "question": "What is the last day to add or drop a course?",
+   "answer": "Add and drop dates are set in the academic calendar issued by the Academy President before each academic year. Check the calendar or ask student affairs.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "Until when can I withdraw from a course?",
+    "What is the deadline for dropping a subject?",
+    "When does the add and drop period end?"
+   ]
+  },
+  {
+   "question": "How can I request an official transcript?",
+   "answer": "Request your official transcript from the student affairs office of your campus. Ask them about the required documents and fees.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "How do I get a copy of my grades record?",
+    "I need an official transcript, what should I do?",
+    "Where do I apply for my academic transcript?"
+   ]
+  },
+  {
+   "question": "How do I appeal an exam grade?",
+   "answer": "Contact your department and the student affairs office about the grade review procedure and its deadline.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "I want to complain about my exam mark, what is the procedure?",
+    "Can I ask for my final exam paper to be re-checked?",
+    "How do I request a regrade of my test result?"
+   ]
+  },
+  {
+   "question": "How do I apply for a makeup exam if I missed my exam with an excuse?",
+   "answer": "A missed final exam is graded zero only when there is no acceptable excuse. If you have an acceptable excuse, submit it to student affairs as soon as possible and ask about the makeup procedure.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "I missed my exam because I was sick, what can I do?",
+    "Is it possible to take a missed exam later?",
+    "How can I get permission to sit a replacement exam?"
+   ]
+  },
+  {
+   "question": "How can I change my major?",
+   "answer": "Discuss it with your academic advisor and the college, and ask student affairs about the transfer procedure and conditions.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "I want to switch from data science to intelligent systems, how?",
+    "What is the procedure for moving to another program?",
+    "Can I move from my current specialization to another one?"
+   ]
+  },
+  {
+   "question": "How do I pay tuition fees?",
+   "answer": "Tuition and fees information is on the Admission section of the Academy website under Tuition and Fees. Ask student affairs about payment methods and deadlines.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "Where can I pay my university fees?",
+    "What are the payment methods for semester tuition?",
+    "How do I settle my tuition payment?"
+   ]
+  },
+  {
+   "question": "How do I apply for a scholarship or discount?",
+   "answer": "Scholarships and discounts are described on the Academy website under Scholarships and Discounts, and in the college scholarships page. Contact student affairs for the application procedure.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "Is there financial aid for students and how can I get it?",
+    "Where do I submit a request for a tuition discount?",
+    "What is the process to get a merit scholarship?"
+   ]
+  },
+  {
+   "question": "How can I get a student ID card?",
+   "answer": "Visit the student affairs office of your campus to issue or replace your student ID card.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "I lost my university card, how do I replace it?",
+    "Where do I issue my student identity card?",
+    "What do I need to obtain a campus ID?"
+   ]
+  },
+  {
+   "question": "What are the graduation requirements?",
+   "answer": "You must complete all required courses of your program (135 credit hours for the Intelligent Systems and Data Science programs) and reach a cumulative GPA of at least 2.00.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "What do I need to finish to graduate?",
+    "How many hours and what GPA do I need to get my degree?",
+    "When am I eligible to graduate?"
+   ]
+  },
+  {
+   "question": "How do I reset my student portal password?",
+   "answer": "Contact the Computer Services Center or your campus IT support to recover your portal login.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "I forgot my password for the student account, what now?",
+    "How can I recover access to my portal login?",
+    "Who can help me when I cannot sign in to the student portal?"
+   ]
+  },
+  {
+   "question": "How does practical training work?",
+   "answer": "Practical training is organized by the Academy's Practical Training website, which lists local and international training. Ask your college about when and how to apply.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "Where can I find internship opportunities?",
+    "Do I have to complete training during my studies?",
+    "How do I apply for local or international training?"
+   ]
+  },
+  {
+   "question": "What is the maximum number of credit hours per semester?",
+   "answer": "The academic load depends on your academic status. Students on probation must reduce their load. Ask your academic advisor for your allowed number of credit hours.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "How many credits am I allowed to register in one term?",
+    "What is the highest course load permitted each semester?",
+    "Why was my load reduced this semester?"
+   ]
+  },
+  {
+   "question": "How can I transfer to the college from another university?",
+   "answer": "Transfer conditions are published in the Transfer Regulation page of the College of Artificial Intelligence. Contact the college admission office for details.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "Can I move to AAST from another university?",
+    "What are the conditions for transferring into the AI college?",
+    "Where can I find the transfer rules?"
+   ]
+  },
+  {
+   "question": "What is the maximum allowed absence in a course?",
+   "answer": "The allowed absence percentage is defined in the Academy regulations; exceeding it leads to forced withdrawal. Check the bylaws or ask your instructor for the exact percentage.",
+   "source": "VERIFY against your college bylaws / student affairs",
+   "paraphrases": [
+    "How many lectures can I miss before being banned from the exam?",
+    "What are the rules about absence from classes?",
+    "Is there a limit on missed sessions per course?"
+   ]
+  }
+ ],
+ "out_of_scope": [
+  "What is the weather like tomorrow?",
+  "How do I cook rice?",
+  "Who won the football match last night?",
+  "What is the capital of France?",
+  "Tell me a funny joke",
+  "What is the best smartphone to buy?",
+  "How much is a Tesla stock today?",
+  "Translate hello to Spanish",
+  "Recommend a good movie for tonight",
+  "How do I lose weight fast?",
+  "Where is the nearest pharmacy?",
+  "What time does the cafeteria close?",
+  "Is there a bus from Dokki to Alexandria?",
+  "How do I learn to play the guitar?",
+  "Who is the best football player in the world?",
+  "Can you recommend a good restaurant nearby?",
+  "How do I fix a flat tire?",
+  "What is the price of gold today?",
+  "How do I get a driving license?",
+  "What is the meaning of life?"
+ ]
+}
